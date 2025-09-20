@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [UltimateQASuite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test(failed)">
+    <classes>
+      <class name="com.shastrats.UltimateQA3">
+        <methods>
+          <include name="Eelement3"/>
+        </methods>
+      </class> <!-- com.shastrats.UltimateQA3 -->
+      <class name="com.shastrats.UltimateQA2">
+        <methods>
+          <include name="Dpage"/>
+        </methods>
+      </class> <!-- com.shastrats.UltimateQA2 -->
+      <class name="com.shastrats.UltimateQA1">
+        <methods>
+          <include name="Bmaximize"/>
+          <include name="Celement1"/>
+          <include name="Aultimateqa"/>
+        </methods>
+      </class> <!-- com.shastrats.UltimateQA1 -->
+      <class name="com.shastrats.UltimateQA4">
+        <methods>
+          <include name="Felement4"/>
+        </methods>
+      </class> <!-- com.shastrats.UltimateQA4 -->
+      <class name="com.shastrats.UltimateQA5">
+        <methods>
+          <include name="Gelement5"/>
+          <include name="H"/>
+        </methods>
+      </class> <!-- com.shastrats.UltimateQA5 -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [UltimateQASuite] -->
