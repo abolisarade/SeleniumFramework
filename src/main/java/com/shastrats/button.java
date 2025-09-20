@@ -13,7 +13,7 @@ public class button {
 		ChromeDriver driver=new ChromeDriver();
         driver.get("https://www.orangecrm.com/");
         WebElement button=driver.findElement(By.xpath("//a[@href=\"/orange-crm-pricing.php\"]"));
-        //button.click();
+       //button.clear();
         System.out.println(button.getText());
         //System.out.println( button.isDisplayed());
         System.out.println(button.isEnabled());
