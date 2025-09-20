@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Automationexersicesuite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test(failed)">
+    <classes>
+      <class name="com.shastrats.Automationexercisecart3">
+        <methods>
+          <include name="E"/>
+        </methods>
+      </class> <!-- com.shastrats.Automationexercisecart3 -->
+      <class name="com.shastrats.AutomationExersiceproducts2">
+        <methods>
+          <include name="D"/>
+        </methods>
+      </class> <!-- com.shastrats.AutomationExersiceproducts2 -->
+      <class name="com.shastrats.Automationexersiceyoutube7">
+        <methods>
+          <include name="I"/>
+        </methods>
+      </class> <!-- com.shastrats.Automationexersiceyoutube7 -->
+      <class name="com.shastrats.AutomationExerciseHome1">
+        <methods>
+          <include name="B"/>
+        </methods>
+      </class> <!-- com.shastrats.AutomationExerciseHome1 -->
+      <class name="com.shastrats.AutomationexersiceApitesting6">
+        <methods>
+          <include name="H"/>
+        </methods>
+      </class> <!-- com.shastrats.AutomationexersiceApitesting6 -->
+      <class name="com.shastrats.Automationexersicesignup4">
+        <methods>
+          <include name="F"/>
+        </methods>
+      </class> <!-- com.shastrats.Automationexersicesignup4 -->
+      <class name="com.shastrats.Automationexersicecontactus8">
+        <methods>
+          <include name="J"/>
+        </methods>
+      </class> <!-- com.shastrats.Automationexersicecontactus8 -->
+      <class name="com.shastrats.Automationexercisetestcases5">
+        <methods>
+          <include name="G"/>
+        </methods>
+      </class> <!-- com.shastrats.Automationexercisetestcases5 -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Automationexersicesuite] -->

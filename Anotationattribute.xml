@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="AnotationattributeSuite">
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="com.shastrats.Annotationswithattribute1"/>
+      <class name="com.shastrats.Annotationswithattribute2"/>
+      <class name="com.shastrats.Annotationswithattribute3"/>
+      <class name="com.shastrats.Annotationswithattribute4"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- AnotationattributeSuite -->
